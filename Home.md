@@ -56,7 +56,7 @@ SYNTAX:
 ABOUT  WSP MVVVC  Framework
 ------------------------------
 
-The   Insurance   Management   Framework   consists    of
+The     WSP MVVVC  Framework   consists    of
 
 Modules  like
 
@@ -150,7 +150,6 @@ to   split  the   parameters   in  to  tokens. So  this    framework   is    ent
 from  Struts,  spring   framework. But   any  Insurance    project   is  easy  to design
 
 and  it  saves    time   and  cost. This  WSP  Framework  also  provide  interact  with   Struts, Spring , hibernate , AJAX, etc.
-
 
 
 
