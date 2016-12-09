@@ -8,9 +8,9 @@ JDK1.0  is   a  new  generation  of  JAVA1.0 technology  focused on interaction 
 About Jdk1.0
 -------------
 
-Jdk1.0  is a  new  generation  of JAVA1.0  belong  to WSIT field.
+Jdk1.0  is a  new  generation  of JAVA1.0  belong  to SIT field.
 
-JDk1.0   is   invented by  wilmix jemin  j  using CDollar  Technology at year 2015.
+JDk1.0   is   invented by  wilmix jemin  j  using JAS  Technology at year 2015.
 
 It  is  designed  like  java  to interact  with  Oplus, S@ , H@, etc.
 
